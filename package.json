@@ -49,7 +49,7 @@
     "@walmartlabs/json-to-simple-graphql-schema": "^2.0.4",
     "autoprefixer": "^10.2.6",
     "autoprefixer9": "npm:autoprefixer@9.x.x",
-    "axios": "^0.21.1",
+    "axios": "^1.15.0",
     "babel-plugin-json-to-proptypes": "^0.1.0",
     "babel-plugin-object-styles-to-template": "^0.2.2",
     "babel-standalone": "^6.26.0",
@@ -73,9 +73,9 @@
     "json_typegen_wasm": "^0.7.0",
     "jsonld": "^5.2.0",
     "jsonschema-protobuf": "^1.0.2",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "markdown": "^0.5.0",
-    "next": "10.2.3",
+    "next": "15.5.15",
     "nprogress": "^0.2.0",
     "postcss": "^8.3.5",
     "postcss-js": "^3.0.3",
@@ -98,7 +98,7 @@
     "ts-to-zod": "^1.11.0",
     "typescript": "4.3.4",
     "xml-js": "^1.6.11",
-    "yaml": "^1.10.2"
+    "yaml": "^1.10.3"
   },
   "devDependencies": {
     "@types/lodash": "^4.14.170",
